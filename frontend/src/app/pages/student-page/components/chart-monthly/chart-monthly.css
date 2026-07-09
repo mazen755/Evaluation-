@@ -1,0 +1,29 @@
+.charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.chart-card {
+  background: #fff;
+  padding: 14px 16px;
+  min-height: 220px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.chart-card h3 {
+  margin: 0 0 10px;
+  color: #12304a;
+  font-size: 15px;
+}
+
+.analysis-pill {
+  background: #eef4ff;
+  color: #1d4ed8;
+  padding: 8px 12px;
+  border-radius: 999px;
+  margin: 8px 0;
+  display: inline-block;
+  font-size: 14px;
+}

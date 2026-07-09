@@ -1,0 +1,54 @@
+.bottom {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.behavior,
+.attendance {
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  min-height: 220px;
+}
+
+.behavior h3,
+.attendance h3 {
+  margin: 0 0 10px;
+  color: #12304a;
+  font-size: 15px;
+}
+
+.circle {
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin: 16px auto 0;
+  font-size: 24px;
+  font-weight: bold;
+  background: conic-gradient(#2f9e44 89%, #eee 0);
+}
+
+.circle::before {
+  content: "";
+  position: absolute;
+  width: 76px;
+  height: 76px;
+  background: white;
+  border-radius: 50%;
+}
+
+.circle span {
+  position: relative;
+  z-index: 1;
+}
+
+.attendance canvas {
+  width: 100%;
+  height: 160px;
+}

@@ -1,0 +1,14 @@
+<div class="student-shell">
+  <div class="student-main">
+    <div class="student-page">
+      <app-header [student]="student"></app-header>
+
+      <div class="student-content">
+        <app-card [summary]="dashboard?.summary"></app-card>
+        <app-chart-monthly [monthlyScores]="dashboard?.monthlyScores"></app-chart-monthly>
+        <app-chart-overview [attendanceOverview]="dashboard?.attendanceOverview"  [gradeDistribution]="dashboard?.gradeDistribution"></app-chart-overview>
+        <app-subject-grades [grades]="dashboard?.subjectGrades"></app-subject-grades>
+      </div>
+    </div>
+  </div>
+</div>

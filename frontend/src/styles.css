@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --sidebar-bg: #7a0a0a;
+  --sidebar-hover: #5e0808;
+  --sidebar-active: #4a0606;
+  --accent: #c0392b;
+  --accent-light: #e74c3c;
+  --top-bar: #ffffff;
+  --body-bg: #f4f6f9;
+  --card-bg: #ffffff;
+  --text-main: #1a1a2e;
+  --text-muted: #6c757d;
+  --border: #e9ecef;
+
+  --primary-red: #620000;
+  --dark-red: #7f0b0b;
+  --dark-blue: #05172f;
+  --back-ground: #f4f7fb;
+  --white: #ffffff;
+  --black: #000000;
+  --grey: #343342;
+  --light-grey: #8e8e93;
+  --border: #e5e7eb;
+  --shadow: 0 3px 10px 3px rgba(15, 23, 42, 0.08);
+  --radius: 14px;
+}

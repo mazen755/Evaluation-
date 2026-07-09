@@ -1,0 +1,31 @@
+.Information{
+    width: 400px;
+    height: 350px;
+    border-radius: 15px;
+    background-color: var(--white);
+    box-shadow: var(--shadow);
+    margin-bottom: 50px;
+}
+.Information h1{
+    padding-top: 25px;
+    text-align: center;
+    font-size: 30px;
+}
+.infoBox{
+    margin: 18px;
+    margin-top: 55px;
+}
+.infoBox h2{
+    font-size: 18px;
+}
+.fontBox{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 10px;
+}
+.line{
+    width: 365px;
+    height: 1px;
+    margin: 20px 0px;
+    background-color: var(--light-grey);
+}

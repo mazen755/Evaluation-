@@ -1,0 +1,65 @@
+.box {
+  font-family: sans-serif;
+  width: 100%;
+  max-width: 100%;
+}
+
+h3 {
+  font-size: 16px;
+  color: #000;
+  margin-bottom: 12px;
+}
+
+.table {
+  background: white;
+  border-radius: 6px;
+  overflow: auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  
+}
+
+
+.header, .row {
+  display: flex;
+  text-align: center;
+  align-items: center;
+}
+
+.header > div, .row > div {
+  flex: 1;
+  padding: 12px 0;
+}
+
+.header {
+  background-color: #031525;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.row {
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+  padding: 4px 0;
+}
+
+.dark-text {
+  color: #1e293b;
+  font-weight: bold;
+}
+
+.red-text {
+  color: #7f1d1d;
+  font-weight: bold;
+}
+
+
+button {
+  background-color: #4c0505;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 15px;
+  font-size: 11px;
+  cursor: pointer;
+}

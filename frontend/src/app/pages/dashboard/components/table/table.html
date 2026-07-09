@@ -1,0 +1,21 @@
+<div class="box">
+  <h3>Student Distribution by Grade</h3>
+  
+  <div class="table">
+    <div class="header">
+      <div>Grade</div>
+      <div>Students</div>
+      <div>Average Score</div>
+      <div>Action</div>
+    </div>
+
+    <div class="row" *ngFor="let item of tableRows">
+      <div class="dark-text">{{ item.grade }}</div>
+      <div class="red-text">{{ item.students }}</div>
+      <div class="dark-text">{{ item.score }}</div>
+      <div>
+        <button (click)="view(item.grade)">View Details</button>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,88 @@
+.student-card {
+  background: linear-gradient(135deg, #720000 0%, #a10d0d 100%);
+  padding: 16px 18px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  box-shadow: 0 8px 24px rgba(114, 0, 0, 0.18);
+}
+
+.student-card h3,
+.student-card p {
+  color: white;
+  margin: 0;
+}
+
+.student-card h3 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.student-card p {
+  font-size: 13px;
+  opacity: 0.95;
+}
+
+.student-info {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.student-info img {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255,255,255,0.25);
+}
+
+.student-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn1,
+.btn2 {
+  height: 40px;
+  min-width: 132px;
+  color: white;
+  border: 0;
+  padding: 0 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  gap: 10px;
+}
+
+.btn1 {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.btn2 {
+  background: white;
+  color: black;
+}
+
+@media (max-width: 768px) {
+  .student-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .student-actions {
+    width: 100%;
+  }
+
+  .btn1,
+  .btn2 {
+    flex: 1;
+  }
+}
+
+

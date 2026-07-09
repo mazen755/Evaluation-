@@ -1,0 +1,25 @@
+<div class="table-box">
+  <h3>Subject Grades</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Subject</th>
+        <th>Monthly</th>
+        <th>Midterm</th>
+        <th>Final</th>
+        <th>Participation</th>
+        <th>Grade</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of grades">
+        <td>{{ item.subjectName }}</td>
+        <td>{{ item.calculatedMonthlyScore }}/{{ item.calculatedMonthlyMaxScore }}</td>
+        <td>{{ item.calculatedMidtermScore }}/{{ item.calculatedMidtermMaxScore }}</td>
+        <td>{{ item.calculatedFinalScore }}/{{ item.calculatedFinalMaxScore }}</td>
+        <td>{{ item.calculatedParticipationScore }}/{{ item.calculatedParticipationMaxScore }}</td>
+        <td class="red_color">{{ item.grade }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

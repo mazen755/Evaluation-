@@ -1,0 +1,23 @@
+.studentsEvaluated{
+    width: 275px;
+    height: 300px;
+    background-color: var(--white);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    justify-content: center;
+    text-align: center;
+    align-content: center;
+}
+.studentsEvaluated h1{
+    margin: 20px 0;
+    font-size: 48px;
+    font-weight: bold;
+}
+.studentsEvaluated img{
+    width: 70px;
+}
+.studentsEvaluated h2{
+    font-size: 19px;
+    font-weight: 500;
+    color: var(--grey);
+}

@@ -1,0 +1,181 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f3f3f3;
+    transition:.3s;
+}
+
+.container{
+    display:flex;
+    min-height:100vh;
+}
+
+/* Sidebar */
+
+.sidebar{
+    width:260px;
+    background:#7a0000;
+    color:#fff;
+    padding:25px 0;
+}
+
+.logo{
+    width:270px;
+    height:70px;
+    background:#fff;
+    border-radius:40px;
+    margin:0 auto 40px;
+    display:flex;
+    margin-left:40px;
+}
+
+.logo img{
+    width:120px;
+    margin-left:50px;
+    border-radius:20px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    padding:16px 35px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    font-size:18px;
+    transition:.3s;
+}
+
+.sidebar ul li:hover{
+    background:#9b0d0d;
+}
+
+.sidebar ul li.active{
+    border:2px solid rgba(255,255,255,.5);
+    border-radius:10px;
+    margin:10px;
+}
+
+/* Main */
+
+.main{
+    flex:1;
+    background:#fff;
+    padding:50px 80px;
+    transition:.3s;
+}
+
+.title h2{
+    font-size:35px;
+    margin-bottom:8px;
+}
+
+.title p{
+    color:#777;
+    margin-bottom:40px;
+}
+
+.setting-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:28px 0;
+    border-bottom:1px solid #d9d9d9;
+    cursor:pointer;
+    transition:.3s;
+}
+
+
+
+.left{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    font-size:28px;
+}
+
+.left span{
+    font-size:32px;
+    font-weight:600;
+}
+
+.right{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    color:#555;
+    font-size:30px;
+}
+
+/* Dark Mode */
+
+.dark{
+    background:#1f1f1f;
+    color:#fff;
+}
+
+.dark .main{
+    background:#2d2d2d;
+    color:#fff;
+}
+
+.dark .setting-item{
+    border-bottom:1px solid #555;
+}
+
+.dark .setting-item:hover{
+    background:#3b3b3b;
+}
+
+.dark .right{
+    color:#ddd;
+}
+
+.dark .title p{
+    color:#ccc;
+}
+
+
+
+/* Arabic */
+html[dir="rtl"] .sidebar{
+    order:2;
+}
+
+html[dir="rtl"] .main{
+    order:1;
+}
+
+html[dir="rtl"] .setting-item{
+    direction:rtl;
+}
+
+html[dir="rtl"] .left{
+    flex-direction:row-reverse;
+}
+
+html[dir="rtl"] .right{
+    flex-direction:row-reverse;
+}
+
+html[dir="rtl"] .title{
+    text-align:right;
+}
+
+ 
+html[dir="rtl"] .logo{
+    direction: ltr;
+}
+
+html[dir="rtl"] .logo img{
+    transform: none;
+}
+
+

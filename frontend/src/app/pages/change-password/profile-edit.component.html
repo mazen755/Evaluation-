@@ -1,0 +1,40 @@
+<div class="profile-card">
+
+  <div class="form-group">
+    <label>Current Password</label>
+    <div class="input-box">
+      <input
+        type="password"
+        [ngModel]="currentPassword()"
+        (ngModelChange)="currentPassword.set($event)"
+        placeholder="Current Password">
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label>New Password</label>
+    <div class="input-box">
+      <input
+        type="password"
+        [ngModel]="newPassword()"
+        (ngModelChange)="newPassword.set($event)"
+        placeholder="New Password">
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label>Confirm Password</label>
+    <div class="input-box">
+      <input
+        type="password"
+        [ngModel]="confirmPassword()"
+        (ngModelChange)="confirmPassword.set($event)"
+        placeholder="Confirm Password">
+    </div>
+  </div>
+
+  <div class="btn-container">
+    <button (click)="save()">Save</button>
+  </div>
+
+</div>

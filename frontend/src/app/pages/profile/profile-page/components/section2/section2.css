@@ -1,0 +1,16 @@
+.section2{
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+
+.d2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.d2 > * {
+    flex: 1;
+    min-width: 280px;
+}

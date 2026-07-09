@@ -1,0 +1,90 @@
+.sidebar{
+    width: 250px;
+    min-width: 250px;
+    position: fixed;
+    height: 100%;
+    background: linear-gradient(180deg, var(--primary-red) 0%, var(--dark-red) 100%);
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    gap: 16px;
+}
+
+.logoBox{
+    width: 85%;
+    height: 76px;
+    background-color: var(--white);
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-self: right;
+    margin-top: 20px;
+}
+
+.logoBox img {
+    max-width: 72px;
+    object-fit: cover;
+}
+
+.brand-label {
+    margin: 0;
+    padding-left: 4px;
+    color: rgba(255,255,255,0.86);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.sidebar-nav {
+    flex: 1;
+    padding: 18px 14px 20px;
+}
+
+.sidebar-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sidebar-links li a{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 12px;
+    text-decoration: none;
+    color: var(--white);
+    border-radius: 12px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.sidebar-links li a:hover,
+.sidebar-links li a:focus-visible {
+    background-color: rgba(255,255,255,0.16);
+    transform: translateX(2px);
+}
+
+.sidebar-links li a span {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.sidebar svg{
+    width: 20px;
+    height: 20px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        min-width: 100%;
+        min-height: auto;
+    }
+}
